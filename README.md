@@ -191,7 +191,6 @@ Potential improvements for a future version include:
 
 ## Author
 
-**Your Name**
 
 - GitHub: [velans-tech](https://github.com/velans-tech)
 - LinkedIn: [Velan S](https://www.linkedin.com/in/thevelans)
